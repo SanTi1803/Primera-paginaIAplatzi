@@ -11,7 +11,7 @@ export function TrendChart({ data }: Props) {
     <div className="h-56 w-full">
       <ResponsiveContainer width="100%" height="100%">
         <BarChart data={data} margin={{ top: 8, right: 8, bottom: 0, left: 8 }}>
-          <CartesianGrid vertical={false} stroke="#f1f1f4" />
+          <CartesianGrid vertical={false} stroke="#27272a" />
           <XAxis dataKey="label" tickLine={false} axisLine={false} fontSize={11} stroke="#a1a1aa" />
           <YAxis
             tickLine={false}
@@ -23,10 +23,16 @@ export function TrendChart({ data }: Props) {
           />
           <Tooltip
             formatter={(value) => formatCurrency(Number(value))}
-            labelStyle={{ color: '#71717a', fontSize: 12 }}
-            contentStyle={{ borderRadius: 8, border: '1px solid #e4e4e7', fontSize: 12 }}
+            labelStyle={{ color: '#a1a1aa', fontSize: 12 }}
+            itemStyle={{ color: '#fafafa' }}
+            contentStyle={{
+              backgroundColor: '#18181b',
+              borderRadius: 8,
+              border: '1px solid #3f3f46',
+              fontSize: 12,
+            }}
           />
-          <Bar dataKey="amount" fill="#18181b" radius={[4, 4, 0, 0]} maxBarSize={40} />
+          <Bar dataKey="amount" fill="#fafafa" radius={[4, 4, 0, 0]} maxBarSize={40} />
         </BarChart>
       </ResponsiveContainer>
     </div>

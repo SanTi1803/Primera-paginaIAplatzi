@@ -9,7 +9,7 @@ type Props = {
 }
 
 const buttonClass =
-  'rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-zinc-600 transition hover:border-zinc-900 hover:text-zinc-900'
+  'rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-zinc-100 hover:text-zinc-100'
 
 export function DataActions({ expenses, onImport, onClear }: Props) {
   const fileInput = useRef<HTMLInputElement>(null)
@@ -51,7 +51,7 @@ export function DataActions({ expenses, onImport, onClear }: Props) {
         </button>
         <button
           type="button"
-          className="rounded-lg border border-zinc-200 bg-white px-3 py-1.5 text-xs font-medium text-zinc-600 transition hover:border-red-500 hover:text-red-600"
+          className="rounded-lg border border-zinc-800 bg-zinc-900 px-3 py-1.5 text-xs font-medium text-zinc-300 transition hover:border-red-500 hover:text-red-400"
           onClick={() => {
             if (window.confirm('¿Borrar todos los gastos guardados?')) onClear()
           }}
@@ -66,7 +66,7 @@ export function DataActions({ expenses, onImport, onClear }: Props) {
           className="hidden"
         />
       </div>
-      {error && <p className="text-xs text-red-600">{error}</p>}
+      {error && <p className="text-xs text-red-400">{error}</p>}
     </div>
   )
 }

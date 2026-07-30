@@ -18,14 +18,14 @@ export function CategoryBreakdown({ totals, grandTotal }: Props) {
         return (
           <li key={category} className="flex flex-col gap-1">
             <div className="flex justify-between text-sm">
-              <span className="text-zinc-600">{category}</span>
-              <span className="font-medium tabular-nums text-zinc-900">
+              <span className="text-zinc-300">{category}</span>
+              <span className="font-medium tabular-nums text-zinc-100">
                 {formatCurrency(amount)}
                 <span className="ml-2 text-xs text-zinc-400">{share.toFixed(0)}%</span>
               </span>
             </div>
-            <div className="h-1.5 w-full rounded-full bg-zinc-100">
-              <div className="h-1.5 rounded-full bg-zinc-900" style={{ width: `${share}%` }} />
+            <div className="h-1.5 w-full rounded-full bg-zinc-800">
+              <div className="h-1.5 rounded-full bg-zinc-100" style={{ width: `${share}%` }} />
             </div>
           </li>
         )
